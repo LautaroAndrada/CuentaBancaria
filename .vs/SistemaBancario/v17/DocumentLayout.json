@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lautaro\\Desktop\\C#\\SistemaBancario\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7791C2BF-0A8D-43EF-9C69-DA53CCC4BB9A}|SistemaBancario\\SistemaBancario.csproj|c:\\users\\lautaro\\desktop\\c#\\sistemabancario\\sistemabancario\\cuentabancaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7791C2BF-0A8D-43EF-9C69-DA53CCC4BB9A}|SistemaBancario\\SistemaBancario.csproj|solutionrelative:sistemabancario\\cuentabancaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7791C2BF-0A8D-43EF-9C69-DA53CCC4BB9A}|SistemaBancario\\SistemaBancario.csproj|c:\\users\\lautaro\\desktop\\c#\\sistemabancario\\sistemabancario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7791C2BF-0A8D-43EF-9C69-DA53CCC4BB9A}|SistemaBancario\\SistemaBancario.csproj|solutionrelative:sistemabancario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CuentaBancaria.cs",
+              "DocumentMoniker": "C:\\Users\\Lautaro\\Desktop\\C#\\SistemaBancario\\SistemaBancario\\CuentaBancaria.cs",
+              "RelativeDocumentMoniker": "SistemaBancario\\CuentaBancaria.cs",
+              "ToolTip": "C:\\Users\\Lautaro\\Desktop\\C#\\SistemaBancario\\SistemaBancario\\CuentaBancaria.cs",
+              "RelativeToolTip": "SistemaBancario\\CuentaBancaria.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwDIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T23:25:59.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lautaro\\Desktop\\C#\\SistemaBancario\\SistemaBancario\\Program.cs",
+              "RelativeDocumentMoniker": "SistemaBancario\\Program.cs",
+              "ToolTip": "C:\\Users\\Lautaro\\Desktop\\C#\\SistemaBancario\\SistemaBancario\\Program.cs",
+              "RelativeToolTip": "SistemaBancario\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA9wBgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T23:24:54.467Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
